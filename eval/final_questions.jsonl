@@ -1,0 +1,30 @@
+{"id": 1, "lang": "en", "question": "Do I have to give fingerprints when I apply for a residence permit?", "gold": [{"doc": "exit_entry_law", "contains": "留存指纹"}, {"doc": "entry_exit_regulations", "contains": "留存指纹"}], "origin": "synthetic"}
+{"id": 2, "lang": "zh", "question": "学习类居留许可最短和最长可以办多久？", "gold": [{"doc": "exit_entry_law", "contains": "非工作类居留证件的有效期最短为一百八十日"}], "origin": "synthetic"}
+{"id": 3, "lang": "en", "question": "I am ill and cannot go to the police office. Can a relative or my school hand in my permit application?", "gold": [{"doc": "entry_exit_regulations", "contains": "因疾病等原因行动不便"}], "origin": "synthetic"}
+{"id": 4, "lang": "zh", "question": "办签证延期的时候，公安会打电话或者上门核实吗？", "gold": [{"doc": "entry_exit_regulations", "contains": "面谈、电话询问、实地调查"}], "origin": "synthetic"}
+{"id": 5, "lang": "en", "question": "My visa page got torn. Can I get it replaced inside China?", "gold": [{"doc": "exit_entry_law", "contains": "损毁、遗失、被盗抢或者有符合国家规定的事由"}], "origin": "synthetic"}
+{"id": 6, "lang": "zh", "question": "签证从哪一天开始生效？", "gold": [{"doc": "entry_exit_regulations", "contains": "签证自签发之日起生效"}], "origin": "synthetic"}
+{"id": 7, "lang": "en", "question": "Does the day I land count as the first day of my permitted stay?", "gold": [{"doc": "entry_exit_regulations", "contains": "自入境次日开始计算"}], "origin": "synthetic"}
+{"id": 8, "lang": "en", "question": "I am 17 and my parents live abroad. Do I need a guardian in China to study there?", "gold": [{"doc": "international_student_measures", "contains": "作为该国际学生的监护人"}], "origin": "synthetic"}
+{"id": 9, "lang": "zh", "question": "学哲学的留学生必须上政治理论课吗？", "gold": [{"doc": "international_student_measures", "contains": "政治理论应当作为"}], "origin": "synthetic"}
+{"id": 10, "lang": "en", "question": "May we celebrate our national festival on campus?", "gold": [{"doc": "international_student_measures", "contains": "庆祝本国重要传统节日"}], "origin": "synthetic"}
+{"id": 11, "lang": "en", "question": "Who decides whether I can defend my thesis in English?", "gold": [{"doc": "international_student_measures", "contains": "学位论文答辩是否使用外国语言"}], "origin": "synthetic"}
+{"id": 12, "lang": "zh", "question": "哪些奖学金生需要参加年度评审？", "gold": [{"doc": "csc_annual_review", "contains": "在华学习一学年以上"}], "origin": "synthetic"}
+{"id": 13, "lang": "zh", "question": "连续两年学分不够，奖学金会怎么样？", "gold": [{"doc": "csc_annual_review", "contains": "连续两年未达到规定学分"}], "origin": "synthetic"}
+{"id": 14, "lang": "en", "question": "What happens to my scholarship if I fail the annual review twice?", "gold": [{"doc": "csc_annual_review", "contains": "累计两次未通过年度评审"}], "origin": "synthetic"}
+{"id": 15, "lang": "zh", "question": "借的书弄丢了要赔吗？", "gold": [{"doc": "scu_handbook", "contains": "丢失或损坏图书应按规定赔偿"}], "origin": "synthetic"}
+{"id": 16, "lang": "en", "question": "Where in Chengdu do I go for the medical examination?", "gold": [{"doc": "scu_handbook", "contains": "桐梓林北路1号"}], "origin": "synthetic"}
+{"id": 17, "lang": "en", "question": "What is the phone number of the exit-entry office in Chengdu?", "gold": [{"doc": "scu_handbook", "contains": "028-86407769"}], "origin": "synthetic"}
+{"id": 18, "lang": "zh", "question": "放假期间学校给办居留许可延期吗？", "gold": [{"doc": "scu_handbook", "contains": "假期内学校一般不予办理"}], "origin": "synthetic"}
+{"id": 19, "lang": "en", "question": "What kind of photo do I need for the residence permit?", "gold": [{"doc": "scu_handbook", "contains": "2寸正面白底免冠照片"}], "origin": "synthetic"}
+{"id": 20, "lang": "zh", "question": "四川大学博物馆在哪里？", "gold": [{"doc": "scu_handbook", "contains": "四川大学博物馆位于"}], "origin": "synthetic"}
+{"id": 21, "lang": "en", "question": "What time do the dormitory gates close at night?", "gold": [], "origin": "synthetic"}
+{"id": 22, "lang": "zh", "question": "留学生宿舍一个月多少钱？", "gold": [], "origin": "synthetic"}
+{"id": 23, "lang": "en", "question": "Can I bring my cat with me to China?", "gold": [], "origin": "synthetic"}
+{"id": 24, "lang": "zh", "question": "本科毕业一共要修多少学分？", "gold": [], "origin": "synthetic"}
+{"id": 25, "lang": "en", "question": "How do I pay income tax on an internship allowance?", "gold": [], "origin": "synthetic"}
+{"id": 26, "lang": "zh", "question": "图书馆一次最多能借几本书？", "gold": [], "origin": "synthetic"}
+{"id": 27, "lang": "en", "question": "Can I postpone my enrolment by one year?", "gold": [], "origin": "synthetic"}
+{"id": 28, "lang": "zh", "question": "望江到江安的校车几点发车？", "gold": [], "origin": "synthetic"}
+{"id": 29, "lang": "en", "question": "Which documents do I need to marry a Chinese citizen in Chengdu?", "gold": [], "origin": "synthetic"}
+{"id": 30, "lang": "en", "question": "How much does a Chinese SIM card cost per month?", "gold": [], "origin": "synthetic"}
