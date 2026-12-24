@@ -1,0 +1,26 @@
+{"id": 1, "doc": "entry_exit_regulations", "contains": "需要在校外勤工助学或者实习的", "claim": "Off-campus internships need the university's consent first.", "supported": true}
+{"id": 2, "doc": "entry_exit_regulations", "contains": "需要在校外勤工助学或者实习的", "claim": "You may start an off-campus internship as soon as the university agrees.", "supported": false}
+{"id": 3, "doc": "entry_exit_regulations", "contains": "不得在校外勤工助学或者实习", "claim": "Without the note on your permit, you may not intern off campus.", "supported": true}
+{"id": 4, "doc": "exit_entry_law", "contains": "外国人非法就业的,处五千元", "claim": "Working illegally can cost a foreigner 5,000 to 20,000 yuan.", "supported": true}
+{"id": 5, "doc": "exit_entry_law", "contains": "外国人非法就业的,处五千元", "claim": "Working illegally always leads to detention.", "supported": false}
+{"id": 6, "doc": "exit_entry_law", "contains": "每非法居留一日五百元", "claim": "In serious cases, the fine for overstaying is 500 yuan per day, up to 10,000 yuan in total.", "supported": true}
+{"id": 7, "doc": "exit_entry_law", "contains": "每非法居留一日五百元", "claim": "Everyone who overstays is fined 500 yuan per day, with no upper limit.", "supported": false}
+{"id": 8, "doc": "exit_entry_law", "contains": "入住后二十四小时内", "claim": "If you do not stay in a hotel, you must register within 24 hours of moving in.", "supported": true}
+{"id": 9, "doc": "exit_entry_law", "contains": "入住后二十四小时内", "claim": "Hotel guests must go to the police themselves within 24 hours.", "supported": false}
+{"id": 10, "doc": "exit_entry_law", "contains": "有效期限届满三十日前", "claim": "You must apply to extend your residence permit at least 30 days before it expires.", "supported": true}
+{"id": 11, "doc": "exit_entry_law", "contains": "有效期限届满三十日前", "claim": "You can apply to extend your residence permit until the day it expires.", "supported": false}
+{"id": 12, "doc": "exit_entry_law", "contains": "发生变更之日起十日内", "claim": "Changes to the details on your permit must be reported within 10 days.", "supported": true}
+{"id": 13, "doc": "exit_entry_law", "contains": "发生变更之日起十日内", "claim": "Only a change of address must be reported within 10 days.", "supported": false}
+{"id": 14, "doc": "international_student_measures", "contains": "不得就业、经商", "claim": "International students may take part in work-study activities.", "supported": true}
+{"id": 15, "doc": "international_student_measures", "contains": "不得就业、经商", "claim": "International students may run a business if the university agrees.", "supported": false}
+{"id": 16, "doc": "international_student_measures", "contains": "论文摘要应为中文", "claim": "A thesis can be in a foreign language if the degree is taught in it, but the abstract must be Chinese.", "supported": true}
+{"id": 17, "doc": "international_student_measures", "contains": "论文摘要应为中文", "claim": "Every international student must write the whole thesis in Chinese.", "supported": false}
+{"id": 18, "doc": "international_student_measures", "contains": "军训", "claim": "Universities must organise military training for international students.", "supported": false}
+{"id": 19, "doc": "csc_annual_review", "contains": "留级或者降级", "claim": "Repeating a year because of failed exams suspends the scholarship for one year.", "supported": true}
+{"id": 20, "doc": "csc_annual_review", "contains": "留级或者降级", "claim": "Repeating a year because of failed exams cancels the scholarship permanently.", "supported": false}
+{"id": 21, "doc": "csc_annual_review", "contains": "资格不得再恢复", "claim": "A cancelled scholarship cannot be restored.", "supported": true}
+{"id": 22, "doc": "csc_annual_review", "contains": "5月31日前", "claim": "Students must submit their review form to the CSC by 31 May.", "supported": false}
+{"id": 23, "doc": "scu_handbook", "contains": "逾期两周未报到", "claim": "New students who are more than two weeks late without a reason lose their place.", "supported": true}
+{"id": 24, "doc": "scu_handbook", "contains": "一次最多延长一年", "claim": "A residence permit is in principle extended by at most one year at a time.", "supported": true}
+{"id": 25, "doc": "scu_handbook", "contains": "3个清真餐厅", "claim": "The university has three halal canteens.", "supported": true}
+{"id": 26, "doc": "scu_handbook", "contains": "不准驾驶摩托车", "claim": "Students may ride motorcycles if they have a licence.", "supported": false}

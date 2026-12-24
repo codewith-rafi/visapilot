@@ -1,0 +1,48 @@
+{"id": 1, "lang": "en", "question": "I just landed in Chengdu on a student visa. How long do I have to get my residence permit?", "gold": [{"doc": "exit_entry_law", "contains": "应当自入境之日起三十日内"}, {"doc": "international_student_measures", "contains": "应当自入境之日起三十日内"}, {"doc": "scu_handbook", "contains": "30天内向成都市公安局"}]}
+{"id": 2, "lang": "en", "question": "My residence permit is about to run out. When should I ask for a new one?", "gold": [{"doc": "exit_entry_law", "contains": "有效期限届满三十日前"}, {"doc": "scu_handbook", "contains": "至少提前30天"}]}
+{"id": 3, "lang": "en", "question": "Can I take an internship at a company outside the university?", "gold": [{"doc": "entry_exit_regulations", "contains": "需要在校外勤工助学或者实习的"}]}
+{"id": 4, "lang": "en", "question": "What is the fine if the police find me working illegally?", "gold": [{"doc": "exit_entry_law", "contains": "外国人非法就业的,处五千元"}]}
+{"id": 5, "lang": "en", "question": "How much can I be fined for overstaying?", "gold": [{"doc": "exit_entry_law", "contains": "每非法居留一日五百元"}]}
+{"id": 6, "lang": "en", "question": "Am I allowed to start a small business while I am a student?", "gold": [{"doc": "international_student_measures", "contains": "不得就业、经商"}]}
+{"id": 7, "lang": "en", "question": "I moved into a rented flat. Do I need to tell the police, and how fast?", "gold": [{"doc": "exit_entry_law", "contains": "入住后二十四小时内"}, {"doc": "scu_handbook", "contains": "24小时之内与房主"}, {"doc": "scu_handbook", "contains": "within 24 hours"}]}
+{"id": 8, "lang": "en", "question": "Do I have to carry my passport with me all the time?", "gold": [{"doc": "exit_entry_law", "contains": "应当随身携带本人的护照"}]}
+{"id": 9, "lang": "en", "question": "I failed some courses and have to repeat a year. What happens to my government scholarship?", "gold": [{"doc": "csc_annual_review", "contains": "留级或者降级"}]}
+{"id": 10, "lang": "en", "question": "Can I get my CSC scholarship back after it was cancelled?", "gold": [{"doc": "csc_annual_review", "contains": "资格不得再恢复"}]}
+{"id": 11, "lang": "en", "question": "What happens if I skip the yearly scholarship review?", "gold": [{"doc": "csc_annual_review", "contains": "无正当理由不参加年度评审"}]}
+{"id": 12, "lang": "en", "question": "Is health insurance compulsory for foreign students?", "gold": [{"doc": "international_student_measures", "contains": "全员保险制度"}, {"doc": "scu_handbook", "contains": "必须购买中国境内的医疗保险"}, {"doc": "international_student_measures", "contains": "必须按照国家有关规定和学校要求投保"}]}
+{"id": 13, "lang": "en", "question": "Can I change my major after I enrol?", "gold": [{"doc": "international_student_measures", "contains": "国际学生可以转专业"}]}
+{"id": 14, "lang": "en", "question": "Do I have to write my thesis in Chinese if my programme is taught in English?", "gold": [{"doc": "international_student_measures", "contains": "论文摘要应为中文"}]}
+{"id": 15, "lang": "en", "question": "Are foreign students required to join military training?", "gold": [{"doc": "international_student_measures", "contains": "军训"}]}
+{"id": 16, "lang": "en", "question": "Can we hold a prayer meeting on campus?", "gold": [{"doc": "international_student_measures", "contains": "宗教聚会"}]}
+{"id": 17, "lang": "en", "question": "I lost my passport. What should I do first?", "gold": [{"doc": "scu_handbook", "contains": "若遗失护照"}, {"doc": "scu_handbook", "contains": "loses their passport"}]}
+{"id": 18, "lang": "en", "question": "How do I put money on my campus card?", "gold": [{"doc": "scu_handbook", "contains": "Recharge procedure"}, {"doc": "scu_handbook", "contains": "校园卡充值"}]}
+{"id": 19, "lang": "en", "question": "My visa ran out while the police were still processing my permit. Am I legal with just the receipt?", "gold": [{"doc": "entry_exit_regulations", "contains": "凭受理回执在中国境内合法居留"}, {"doc": "entry_exit_regulations", "contains": "凭受理回执在中国境内合法停留"}]}
+{"id": 20, "lang": "en", "question": "If I am expelled from China (驱逐出境), how long until I can come back?", "gold": [{"doc": "exit_entry_law", "contains": "十年内不准入境"}]}
+{"id": 21, "lang": "zh", "question": "我想去公司实习，需要先办什么手续？", "gold": [{"doc": "entry_exit_regulations", "contains": "需要在校外勤工助学或者实习的"}]}
+{"id": 22, "lang": "zh", "question": "留学生可以在外面打工赚钱吗？", "gold": [{"doc": "international_student_measures", "contains": "不得就业、经商"}, {"doc": "entry_exit_regulations", "contains": "不得在校外勤工助学或者实习"}, {"doc": "exit_entry_law", "contains": "外国留学生违反勤工助学管理规定"}]}
+{"id": 23, "lang": "zh", "question": "换了新护照以后要去哪里改信息？", "gold": [{"doc": "exit_entry_law", "contains": "发生变更之日起十日内"}, {"doc": "scu_handbook", "contains": "换发新护照后"}]}
+{"id": 24, "lang": "zh", "question": "签证逾期没走会怎么处罚？", "gold": [{"doc": "exit_entry_law", "contains": "每非法居留一日五百元"}]}
+{"id": 25, "lang": "zh", "question": "居留许可一次最多能延多久？", "gold": [{"doc": "scu_handbook", "contains": "一次最多延长一年"}]}
+{"id": 26, "lang": "zh", "question": "租房子住要带哪些材料去派出所？", "gold": [{"doc": "scu_handbook", "contains": "房主需携带户口簿"}]}
+{"id": 27, "lang": "zh", "question": "奖学金年审看哪些方面？", "gold": [{"doc": "csc_annual_review", "contains": "学习态度和考勤情况"}]}
+{"id": 28, "lang": "zh", "question": "受了留校察看处分，国家奖学金还能拿吗？", "gold": [{"doc": "csc_annual_review", "contains": "留校察看处分"}]}
+{"id": 29, "lang": "zh", "question": "学校什么时候把奖学金评审结果报上去？", "gold": [{"doc": "csc_annual_review", "contains": "5月31日前"}]}
+{"id": 30, "lang": "zh", "question": "体检没过还能注册吗？", "gold": [{"doc": "scu_handbook", "contains": "不予注册"}, {"doc": "international_student_measures", "contains": "经体检确认患有"}]}
+{"id": 31, "lang": "zh", "question": "保险一年多少钱，在哪里买？", "gold": [{"doc": "scu_handbook", "contains": "1000元"}, {"doc": "scu_handbook", "contains": "每学期保险费用为500元"}, {"doc": "scu_handbook", "contains": "insurance premium for each"}, {"doc": "scu_handbook", "contains": "1000 yuan"}]}
+{"id": 32, "lang": "zh", "question": "我是短期学习，应该办哪种签证？", "gold": [{"doc": "entry_exit_regulations", "contains": "X2字签证,发给"}, {"doc": "entry_exit_regulations", "contains": "X2字签证，发给"}, {"doc": "international_student_measures", "contains": "X1字或X2字签证"}]}
+{"id": 33, "lang": "zh", "question": "开学晚到两个星期会有什么后果？", "gold": [{"doc": "scu_handbook", "contains": "逾期两周未报到"}]}
+{"id": 34, "lang": "zh", "question": "一卡通丢了怎么办？", "gold": [{"doc": "scu_handbook", "contains": "校园卡遗失"}, {"doc": "scu_handbook", "contains": "丢失了校园卡"}]}
+{"id": 35, "lang": "zh", "question": "宿舍里可以用大功率电器做饭吗？", "gold": [{"doc": "scu_handbook", "contains": "严禁使用超大功率电器"}]}
+{"id": 36, "lang": "zh", "question": "食堂能用现金吗？有没有清真餐厅？", "gold": [{"doc": "scu_handbook", "contains": "3个清真餐厅"}]}
+{"id": 37, "lang": "zh", "question": "可以骑摩托车上学吗？", "gold": [{"doc": "scu_handbook", "contains": "不准驾驶摩托车"}]}
+{"id": 38, "lang": "zh", "question": "我们几个老乡想在学校成立同乡会，行不行？", "gold": [{"doc": "international_student_measures", "contains": "成立联谊团体"}]}
+{"id": 39, "lang": "zh", "question": "公司没有给我办工作许可就让我上班，公司会被罚吗？", "gold": [{"doc": "exit_entry_law", "contains": "非法聘用外国人的,处每非法聘用一人一万元"}]}
+{"id": 40, "lang": "zh", "question": "健康证明开出来多久有效？", "gold": [{"doc": "entry_exit_regulations", "contains": "6个月内有效"}]}
+{"id": 41, "lang": "en", "question": "How much is the monthly CSC living allowance for master's students?", "gold": []}
+{"id": 42, "lang": "en", "question": "What GPA do I need to graduate from Sichuan University?", "gold": []}
+{"id": 43, "lang": "en", "question": "How do I get a Chinese driving licence?", "gold": []}
+{"id": 44, "lang": "en", "question": "What time does the Jiang'an library close?", "gold": []}
+{"id": 45, "lang": "zh", "question": "留学生毕业后可以申请工作签证的工资要求是多少？", "gold": []}
+{"id": 46, "lang": "zh", "question": "川大到双流机场坐几号地铁？", "gold": []}
+{"id": 47, "lang": "zh", "question": "HSK 六级什么时候报名？", "gold": []}
+{"id": 48, "lang": "zh", "question": "学费可以分期付款吗？", "gold": []}

@@ -1,0 +1,9 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+data/index/
+data/traces.jsonl
+data/corpus/scu_handbook.md
+eval/results/
+eval/queries.json
